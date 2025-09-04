@@ -1,6 +1,8 @@
 #ifndef FS_H
 #define FS_H
 
+#include <stddef.h>
+
 // List files in user directory
 void list_files(const char *username, char *outbuf, size_t outsize);
 
